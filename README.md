@@ -6,7 +6,7 @@ The project uses Python and machine learning techniques to generate personalized
 
 ## 🚀 Live Demo
 
-Coming soon!
+[Launch CineMatch] (https://cinematchrecommendationsystem.streamlit.app/)
 ## 📸 Application Screenshots
 
 ### Home Page
