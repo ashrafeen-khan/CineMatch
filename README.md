@@ -7,6 +7,13 @@ The project uses Python and machine learning techniques to generate personalized
 ## 🚀 Live Demo
 
 Coming soon!
+## 📸 Application Screenshots
+
+### Home Page
+![CineMatch Home Page](screenshots/homepage.png)
+
+### Movie Recommendations
+![CineMatch Recommendations](screenshots/recommendations.png)
 
 ## ✨ Features
 
