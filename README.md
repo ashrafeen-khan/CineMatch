@@ -59,6 +59,16 @@ CineMatch uses three recommendation approaches:
 | Development | Jupyter Notebook, VS Code |
 | Version Control | Git, GitHub |
 
+## 📈 Model Evaluation
+
+The recommendation approaches are evaluated using **Precision@10** and **Recall@10**.
+
+- **Precision@10:** Measures how many of the top 10 recommended movies are relevant to the user.
+- **Recall@10:** Measures how many of the user's relevant movies are successfully included in the top 10 recommendations.
+
+These metrics help compare the performance of Content-Based Filtering, Collaborative Filtering, and the Hybrid Recommendation approach.
+
+
 ## 📊 Dataset
 
 This project uses the **MovieLens Latest Small Dataset**.
